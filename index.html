@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pergunta Especial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff0f5; /* Rosa bem clarinho */
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(214, 51, 132, 0.1);
+            max-width: 350px;
+            width: 90%;
+        }
+
+        h1 { 
+            color: #d63384; 
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 50px;
+            background-color: #ff85a2;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+            background-color: #d63384;
+        }
+
+        /* Tela Final Rosa */
+        #tela-final {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: #ff69b4; /* Rosa Choque */
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            z-index: 10;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        #tela-final h2 {
+            color: white;
+            font-size: 2.2rem;
+            padding: 30px;
+            line-height: 1.4;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="pergunta-box">
+        <h1>Você gosta do Arthur?</h1>
+        <button class="btn" onclick="mostrarFinal()">Sim</button>
+        <button class="btn" onclick="mostrarFinal()">Claro</button>
+        <button class="btn" onclick="mostrarFinal()">Óbvio</button>
+        <button class="btn" onclick="mostrarFinal()">Loucamente</button>
+        <button class="btn" onclick="mostrarFinal()">Todas opções acima</button>
+    </div>
+
+    <div id="tela-final">
+        <h2>O Arthur só tem olhos para a Gyovana! ❤️</h2>
+    </div>
+
+    <script>
+        function mostrarFinal() {
+            document.getElementById('pergunta-box').style.display = 'none';
+            document.getElementById('tela-final').style.display = 'flex';
+        }
+    </script>
+</body>
+</html>
